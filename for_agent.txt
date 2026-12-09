@@ -1,0 +1,9 @@
+Most recent prompt before syncing
+
+I just migrated the rust macroquad code from combat_rust (Another project folder in the same parent directory) to lua + love2d. 
+We're continuing OrientStrike, a 2D top-down (3/4 perspective, not isometric) action combat game in LÖVE 11.4 (Lua 5.1 / LuaJIT) with a 640×360 pixel-art canvas scaled to 1280×720.
+
+Please read inspiration.md for the combat/Path roadmap, and run lua tests/run_tests.lua and lovec . --self-test to verify changes.
+
+Next, I want to work on: [e.g., adding basic attacks + target dummies / replacing procedural player rectangles with sprite sheets].
+You may freely access and read through the source code of the current game, which is in beta but does build. 
